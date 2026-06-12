@@ -6,7 +6,7 @@ const Database = async(mongoose)=>{
         console.log("mongoose is connected")
 
     }catch(err){
-        consol.log("mongoose is not connented ")
+        console.log("mongoose is not connented ")
 
     }
 }
