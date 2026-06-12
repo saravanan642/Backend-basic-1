@@ -5,9 +5,6 @@ const Express = require("express")
 const { default: mongoose } = require("mongoose")
 const app = Express()
 const port = process.env.PORT
-app.listen(port, () => {
-    console.log("port successfully runninng ", port)
-}
-)
+
 Listen(app)
 Database(mongoose)
